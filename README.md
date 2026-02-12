@@ -296,13 +296,6 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ---
 
-## 👤 Author
-
-**Your Name**
-- LinkedIn: [Your LinkedIn Profile]
-- GitHub: [@YourGitHub](https://github.com/yourusername)
-- Portfolio: [Your Portfolio Website]
-
 ---
 
 ## 🙏 Acknowledgments
@@ -312,12 +305,6 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 - Tools: Scikit-learn, NLTK, Pandas, Matplotlib
 
 ---
-
-## 📞 Contact
-
-For questions or collaboration opportunities, feel free to reach out!
-
-**Email:** your.email@example.com
 
 ---
 
