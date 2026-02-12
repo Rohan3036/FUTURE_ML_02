@@ -427,9 +427,6 @@ docker-compose build --no-cache
 
 ---
 
-## Support
-
 For deployment issues:
 - Check logs: `docker-compose logs`
 - GitHub Issues: [Your Repo]
-- Email: your.email@example.com

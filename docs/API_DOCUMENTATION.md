@@ -309,12 +309,6 @@ Currently, there are no rate limits. For production deployment, implement rate l
 
 ---
 
-## Support
-
-For issues or questions:
-- GitHub Issues: [Your GitHub Repo]
-- Email: your.email@example.com
-
 ---
 
 ## Changelog
